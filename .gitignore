@@ -1,18 +1,8 @@
-# Byte-compiled / cache
+@"
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Virtual environments
 venv/
 .venv/
-env/
-ENV/
-
-# IDE / Editor
 .vscode/
 .idea/
-
-# OS files
-.DS_Store
-Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
