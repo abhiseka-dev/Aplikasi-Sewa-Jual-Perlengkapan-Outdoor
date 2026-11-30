@@ -1,5 +1,5 @@
 import sys
-from PyQt5.QtCore import Qt
+from PyQt5.QtCore import Qt, pyqtSignal
 from PyQt5.QtWidgets import (
     QApplication,
     QFrame,
@@ -12,6 +12,9 @@ from PyQt5.QtWidgets import (
 )
 
 class LoginPage(QWidget):
+
+    login_berhasil = pyqtSignal(str)
+
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Login Page")
@@ -73,11 +76,9 @@ class LoginPage(QWidget):
         pass
 
     def fungsi_login(self):
-        # MASUKKAN FUNGSI DISINI
-        pass
+        username = self.username_entry.text().strip()
+        password = self.password_entry.text()
 
-if __name__ == "__main__":
-    app = QApplication(sys.argv)
-    window = LoginPage()
-    window.show()
-    sys.exit(app.exec())
+        if username and password:
+            self.login_berhasil.emit(username)
+
