@@ -2,7 +2,6 @@ from PyQt5.QtWidgets import (
     QPushButton,
     QVBoxLayout,
     QHBoxLayout,
-    QGridLayout,
     QLineEdit,
     QApplication,
     QWidget,
@@ -14,6 +13,7 @@ class LoginPage(QWidget):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Login Page")
+        self.resize(200,250)
 
         layout_root = QVBoxLayout()
         self.selamat_datang = QLabel("Selamat Datang Di Aplikasi Jual Sewa Perlengkapan Outdoor!")
