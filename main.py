@@ -19,7 +19,7 @@ class LoginPage(QWidget):
     super().__init__()
     self.setObjectName("LoginPage")
     self.setWindowTitle("Login Page")
-    self.resize(800, 500)
+    self.resize(800, 500)  
 
     outer_layout = QVBoxLayout()
     outer_layout.addStretch(1)
@@ -165,11 +165,7 @@ class LoginPage(QWidget):
     pass
 
   def fungsi_login(self):
-    username = self.username_entry.text().strip()
-    password = self.password_entry.text()
-
-    if username and password:
-      self.login_berhasil.emit(username)
+    pass
 
 
 if __name__ == "__main__":

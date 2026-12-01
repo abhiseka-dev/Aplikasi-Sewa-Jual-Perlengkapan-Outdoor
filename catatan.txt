@@ -1,1 +1,11 @@
 David sudah Join Github
+
+Cara Pake Github:
+
+UPDATE Projek ke versi terbaru (penting agar ga bentrok)
+    git pull origin main
+
+SIMPAN Perubahan
+    git add .
+    git commit -m "PESAN KAMU"
+    git push
